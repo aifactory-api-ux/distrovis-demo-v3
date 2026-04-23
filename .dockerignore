@@ -1,0 +1,15 @@
+node_modules/
+.git/
+.gitignore
+*.md
+*.log
+.env
+.env.*
+dist/
+build/
+.vscode/
+.idea/
+*.test.ts
+*.test.tsx
+coverage/
+*.log

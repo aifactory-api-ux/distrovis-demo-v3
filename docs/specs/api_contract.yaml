@@ -1,0 +1,68 @@
+# API_CONTRACT.md
+
+## Endpoints
+
+---
+
+### GET /api/kpis
+
+| Field            | Value                |
+|------------------|---------------------|
+| Method           | GET                 |
+| Path             | /api/kpis           |
+| Request Body     | None                |
+| Response Schema  | `{ "total_ordenes": number, "ordenes_pendientes": number, "ordenes_completadas": number, "productos_despachados": number }` |
+| HTTP Status Code | 200                 |
+| Auth Required    | No                  |
+
+---
+
+### GET /api/ordenes
+
+| Field            | Value                |
+|------------------|---------------------|
+| Method           | GET                 |
+| Path             | /api/ordenes        |
+| Request Body     | None                |
+| Response Schema  | `[{ "id": number, "planta_id": number, "centro_id": number, "producto": string, "cantidad": number, "fecha_creacion": string, "estado": string }]` |
+| HTTP Status Code | 200                 |
+| Auth Required    | No                  |
+
+---
+
+### POST /api/ordenes
+
+| Field            | Value                |
+|------------------|---------------------|
+| Method           | POST                |
+| Path             | /api/ordenes        |
+| Request Body     | `{ "planta_id": number, "centro_id": number, "producto": string, "cantidad": number, "estado": string }` |
+| Response Schema  | `{ "id": number, "planta_id": number, "centro_id": number, "producto": string, "cantidad": number, "fecha_creacion": string, "estado": string }` |
+| HTTP Status Code | 201                 |
+| Auth Required    | No                  |
+
+---
+
+### GET /api/plantas
+
+| Field            | Value                |
+|------------------|---------------------|
+| Method           | GET                 |
+| Path             | /api/plantas        |
+| Request Body     | None                |
+| Response Schema  | `[{ "id": number, "nombre": string, "ubicacion": string }]` |
+| HTTP Status Code | 200                 |
+| Auth Required    | No                  |
+
+---
+
+### GET /api/centros
+
+| Field            | Value                |
+|------------------|---------------------|
+| Method           | GET                 |
+| Path             | /api/centros        |
+| Request Body     | None                |
+| Response Schema  | `[{ "id": number, "nombre": string, "ubicacion": string }]` |
+| HTTP Status Code | 200                 |
+| Auth Required    | No                  |
